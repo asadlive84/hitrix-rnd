@@ -1,0 +1,6 @@
+orm:
+  default:
+    mysql: ENV[DEFAULT_MYSQL]
+    redis: ENV[DEFAULT_REDIS]
+    locker: default
+    local_cache: 1000
